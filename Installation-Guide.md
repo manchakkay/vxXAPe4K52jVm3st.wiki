@@ -49,7 +49,8 @@ sudo apt install nginx
 ```
 
 ## 2 - Настройка PHP-FPM и Nginx
-### 2.1 Конфигурация Nginx: `/etc/nginx/nginx.conf`
+### 2.1 Конфигурация Nginx: 
+`/etc/nginx/nginx.conf`
 ```shell
 user www-data;
 worker_processes auto;
@@ -105,7 +106,8 @@ http {
 }
 ```
 
-### 2.2 Конфигурация PHP-FPM `/etc/php/8.1/fpm/php.ini`
+### 2.2 Конфигурация PHP-FPM 
+`/etc/php/8.1/fpm/php.ini`
 
 ```shell
 # Изменить строчки
@@ -114,7 +116,8 @@ upload_max_filesize = 100M
 max_file_uploads = 50
 ```
 
-### 2.3 Конфигурация сайта: `/etc/nginx/sites-available/default`
+### 2.3 Конфигурация сайта: 
+`/etc/nginx/sites-available/default`
 
 ```shell
 
@@ -275,7 +278,8 @@ sudo git clone -b main https://github.com/AUTHOR/REPO.git
 ```shell
 composer install
 ```
-### 4.2 - Настройка сайта: `/var/www/html/REPO/.env`
+### 4.2 - Настройка сайта: 
+`/var/www/html/REPO/.env`
 ```shell
 APP_NAME=fbki-isu-ru
 APP_ENV=local
